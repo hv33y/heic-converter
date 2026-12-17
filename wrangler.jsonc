@@ -1,0 +1,11 @@
+{
+  // Cloudflare Workers (static assets). Deploy with: npm run build && npx wrangler deploy
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "heic-converter",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // Unknown URLs return a real 404 (serves 404.html) instead of a soft-404 homepage
+    "not_found_handling": "404-page"
+  }
+}
